@@ -6,3 +6,6 @@
       background-color[state: normal]: $blue
       background-color[state: highlighted]: lighten($blue, 20%)
     }
+
+## Extend UISearchBar
+@keithnorm writes, "The other way is to write a UISearchBar extension that swizzles didMoveToWindow the same way Classy does it for UIView See https://github.com/cloudkite/Classy/blob/master/Classy/Additions/UIView%2BCASAdditions.m#L25 for details."
