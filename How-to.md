@@ -7,7 +7,7 @@ From [Issue #65](https://github.com/ClassyKit/Classy/issues/65):
 
 ***
 ## Loading images from remote URLs
-From [https://github.com/ClassyKit/Classy/issues/69](Issue #69)
+From [Issue #69](https://github.com/ClassyKit/Classy/issues/69)
 
 In the stylesheet:
 
@@ -21,7 +21,7 @@ In code, declare a property:
     @property (nonatomic) NSString* backgroundImagePath;
     @end
 
-Then override `cas_updateStyling` and use something like [https://github.com/AFNetworking/AFNetworking/blob/master/UIKit%2BAFNetworking/UIImageView%2BAFNetworking.h#L78](UIKit+AFNetworking) to load the image:
+Then override `cas_updateStyling` and use something like [UIKit+AFNetworking](https://github.com/AFNetworking/AFNetworking/blob/master/UIKit%2BAFNetworking/UIImageView%2BAFNetworking.h#L78) to load the image:
 
     @implementation MyView 
     - (void)cas_updateStyling {
