@@ -32,3 +32,10 @@ Then override `cas_updateStyling` and use something like [UIKit+AFNetworking](ht
 
 
 ***
+
+## Set a UIImageView subclass's contentMode property to aspect fit 
+From [Issue #72](https://github.com/ClassyKit/Classy/issues/72)
+
+Enums cannot be automatically picked up by reflection in objc so anything which is an enum value uses a custom mapping. For contentMode mappings, see [this code](https://github.com/ClassyKit/Classy/blob/d0ff8d87a3a1113ed7e61153740fef597af2ac7c/Classy/Parser/CASStyler.m#L492).
+
+***
