@@ -75,16 +75,18 @@ This goes before your call to set the defaultStyler for CASStyler, typically in 
 }
 ```
 
+Now, we can define our button background colors in the stylesheet. The example styles UIButton and its descendants.
+
 #### stylesheet.cas
 ```stylus
-UIButton.primary {
-    backgroundColor[state:normal]: $color_green
-    backgroundColor[state:disabled]: $color_blue
-    backgroundColor[state:highlighted]: #FFFF00
-    title-color[state:normal] $color_red
-    title-color[state:highlighted] $color_green
+^UIButton {
+    backgroundColor[state:normal]: #00FF00
+    backgroundColor[state:disabled]: #0000FF
+    backgroundColor[state:highlighted]: #FF0000
+    title-color[state:normal] #FF0000
+    title-color[state:highlighted] #00FF00
     title-label: @{
-        font: $font_standard 14
+        font: OpenSans-SemiBold 10
     }
 }
 ```
