@@ -75,7 +75,7 @@ This goes before your call to set the defaultStyler for CASStyler, typically in 
 }
 ```
 
-Now, we can define our button background colors in the stylesheet. The example styles UIButton and its descendants.
+Now, we can define our button background colors in the stylesheet. This example styles UIButton and its descendants.
 
 #### stylesheet.cas
 ```stylus
