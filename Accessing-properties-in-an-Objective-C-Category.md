@@ -48,3 +48,29 @@ To do this, we start with the following category on UIColor, courtesy of [Zachar
 @end
 ```
 
+Next we need to set up the CASObjectClassDescriptor to handle the property and matching method from the category.
+This goes before your call to set the defaultStyler for CASStyler, typically in main.m or AppDelegate.m. Here I the relevant example from the example:
+
+#### AppDelegate.m (application:didFinishLaunchingWithOptions:)
+```objective-c
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    // Override point for customization after application launch.
+    
+    CASObjectClassDescriptor *buttonClassDescriptor = [CASStyler .defaultStyler objectClassDescriptorForClass:UIButton.class];
+    CASArgumentDescriptor *colorArg = [CASArgumentDescriptor argWithClass:UIColor.class];
+    NSDictionary *controlStateMap = @{
+            @"normal"       : @(UIControlStateNormal),
+            @"highlighted"  : @(UIControlStateHighlighted),
+            @"disabled"     : @(UIControlStateDisabled),
+            @"selected"     : @(UIControlStateSelected),
+    };
+    CASArgumentDescriptor *stateArg = [CASArgumentDescriptor argWithName:@"state" valuesByName:controlStateMap];
+    [buttonClassDescriptor setArgumentDescriptors:@[colorArg, stateArg] setter:@selector(setBackgroundColor:forState:) forPropertyKey:@"backgroundColor"];
+
+#if TARGET_IPHONE_SIMULATOR
+    NSString *absoluteFilePath = CASAbsoluteFilePath(@"Styles/stylesheet.cas");
+    [CASStyler defaultStyler].watchFilePath = absoluteFilePath;
+#endif
+    return YES;
+}
+```
