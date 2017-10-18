@@ -1,6 +1,6 @@
 The following example shows how to set the background color of a UIButton using a class category with properties.
 
-We want to be able to set the background color by simply setting a UIColor property.
+We want to be able to set the background color by simply setting a UIColor property and a control state.
 
 To do this, we start with the following category on UIButton, courtesy of [Zachary Wilson](https://github.com/zmonteca/UIButton-PLColor):
 
