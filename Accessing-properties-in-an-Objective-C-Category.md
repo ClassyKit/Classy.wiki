@@ -76,7 +76,7 @@ This goes before your call to set the defaultStyler for CASStyler, typically in 
 ```
 
 #### stylesheet.cas
-```styla
+```stylus
 UIButton.primary {
     backgroundColor[state:normal]: $color_green
     backgroundColor[state:disabled]: $color_blue
