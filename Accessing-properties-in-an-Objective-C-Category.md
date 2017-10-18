@@ -4,7 +4,7 @@ We want to be able to set the background color by simply setting a UIColor prope
 
 To do this, we start with the following category on UIColor, courtesy of [Zachary Wilson](https://github.com/zmonteca/UIButton-PLColor):
 
-### UIButton+PLColor.h
+#### UIButton+PLColor.h
 ```
 #import <UIKit/UIKit.h>
 
