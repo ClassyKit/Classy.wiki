@@ -49,7 +49,7 @@ To do this, we start with the following category on UIButton, courtesy of [Zacha
 ```
 
 Next we need to set up the CASObjectClassDescriptor to handle the property and matching method from the category.
-This goes before your call to set the defaultStyler for CASStyler, typically in main.m or AppDelegate.m. Here is the example method:
+This goes before your call to set the defaultStyler for CASStyler, typically in main.m or AppDelegate.m. Below is the example method. Note that we have to provide a dictionary of control states, as Objective-C does provide an introspection mechanism for them:
 
 #### AppDelegate.m (application:didFinishLaunchingWithOptions:)
 ```objective-c
