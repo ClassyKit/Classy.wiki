@@ -74,3 +74,17 @@ This goes before your call to set the defaultStyler for CASStyler, typically in 
     return YES;
 }
 ```
+
+#### stylesheet.cas
+```styla
+UIButton.primary {
+    backgroundColor[state:normal]: $color_green
+    backgroundColor[state:disabled]: $color_blue
+    backgroundColor[state:highlighted]: #FFFF00
+    title-color[state:normal] $color_red
+    title-color[state:highlighted] $color_green
+    title-label: @{
+        font: $font_standard 14
+    }
+}
+```
