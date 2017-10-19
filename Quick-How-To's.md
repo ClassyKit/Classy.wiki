@@ -13,9 +13,11 @@ From [Issue #69](https://github.com/ClassyKit/Classy/issues/69)
 
 In the stylesheet:
 
-    MyView.myClass {
-        background-image-path: "http://somewhere.com/images/icon.png"
-    }
+```stylus
+MyView.myClass {
+    background-image-path: "http://somewhere.com/images/icon.png"
+}
+```
 
 In code, declare a property:
 
