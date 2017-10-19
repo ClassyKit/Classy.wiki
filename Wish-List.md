@@ -12,7 +12,8 @@ From [Issue #86](https://github.com/ClassyKit/Classy/issues/86) for additional c
 
 ***
 
-## Extend UISearchBar
+## Extend UISearchBar ([Issue #98](https://github.com/ClassyKit/Classy/issues/98))
+
 @keithnorm writes, "The other way is to write a UISearchBar extension that swizzles didMoveToWindow the same way Classy does it for UIView See https://github.com/cloudkite/Classy/blob/master/Classy/Additions/UIView%2BCASAdditions.m#L25 for details."
 
 ***
