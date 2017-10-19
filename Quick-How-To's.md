@@ -85,3 +85,10 @@ Call the following, replacing **myView** with your view:
 From [Issue #48](https://github.com/ClassyKit/Classy/issues/48)
 
 The way web devs did this before :nth-child was invented was to append a class of "even" to the even table rows and define the styles for .even in your CSS file. Could do the same with Classy and would be more in line with what I think is great about the separation between style and content that Classy provides. I can work up an example if you want more details.
+
+***
+
+## Xcode langspec
+From [Issue #11](https://github.com/ClassyKit/Classy/issues/11)
+
+[Classy-langspec](https://github.com/keithnorm/Classy-langspec/)
