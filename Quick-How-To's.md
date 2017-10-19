@@ -44,3 +44,19 @@ Enums cannot be automatically picked up by reflection in objc so anything which 
 From [Issue #73](https://github.com/ClassyKit/Classy/issues/73)
 
 See the [Custom Views](http://classykit.github.io/Classy/custom-views/) section of the documentation.
+
+***
+
+## Enabling live reload under Swift
+From [Issue #94](https://github.com/ClassyKit/Classy/issues/94)
+
+Add the following to your app delegate application:didFinishLaunchingWithOptions: method:
+
+```swift
+if UIDevice.currentDevice().systemName.compare("iPhone Simulator") == .OrderedSame {
+    let curFilePath = __FILE__
+    let curFileDir = curFilePath.stringByDeletingLastPathComponent;
+    let styleFilePath = curFileDir.stringByAppendingPathComponent("StyleSheets/stylesheet.cas")
+    CASStyler.defaultStyler().watchFilePath = styleFilePath
+}
+```
