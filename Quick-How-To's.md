@@ -67,3 +67,14 @@ if UIDevice.currentDevice().systemName.compare("iPhone Simulator") == .OrderedSa
     CASStyler.defaultStyler().watchFilePath = styleFilePath
 }
 ```
+
+***
+
+## Forcing offscreen view to restyle
+From [Issue #64](https://github.com/ClassyKit/Classy/issues/64)
+
+Call the following, replacing **myView** with your view:
+
+```objective-c
+[CASStyler.defaultStyler styleItem:myView];
+```
